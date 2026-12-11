@@ -11,5 +11,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Main Menu.unity
     guid: a3929c977a8843d4da659cee1219a29b
+  - enabled: 1
+    path: Assets/Scenes/Standerd.unity
+    guid: b3c74caf20014d549b8ae8b04e4dca08
+  - enabled: 1
+    path: Assets/Scenes/Time Trial.unity
+    guid: 3b741d0b394ec4445890112c78bffe22
+  - enabled: 1
+    path: Assets/Scenes/Elimination.unity
+    guid: 3ad21fda0eb38a84f8d8b43e6c5b0adf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

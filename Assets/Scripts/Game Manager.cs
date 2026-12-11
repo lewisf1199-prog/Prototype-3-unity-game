@@ -67,19 +67,16 @@ public class GameManager : MonoBehaviour
     {
         if (isGameOver) return;
 
-        // Quick-restart UX feature
         if (Input.GetKeyDown(KeyCode.R))
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
 
-        // Countdown logic for Time Trial
         if (currentMode == GameMode.TimeTrial)
         {
             currentTime -= Time.deltaTime;
             timerText.text = Mathf.CeilToInt(currentTime).ToString() + "s";
 
-            // UX Polish: Turn timer red under 10 seconds
             if (currentTime <= 10f) timerText.color = Color.red;
 
             if (currentTime <= 0f)
